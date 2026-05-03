@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mundo Béisbol | El Rey de los Deportes</title>
+    <style>
+        /* Estilos Generales */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #0d1117; /* Negro azulado */
+            color: #ffffff;
+        }
+
+        /* Navegación */
+        header {
+            background-color: #001f3f; /* Azul Marino */
+            padding: 1rem 0;
+            text-align: center;
+            border-bottom: 3px solid #007bff;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        nav a:hover {
+            color: #007bff;
+        }
+
+        /* Héroe / Banner */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1508344928928-7165b67de128?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 400px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin: 0;
+            color: #007bff;
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.8);
+        }
+
+        /* Secciones */
+        .container {
+            max-width: 1000px;
+            margin: 20px auto;
+            padding: 20px;
+        }
+
+        .section {
+            background-color: #161b22; /* Negro suave */
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            border-left: 5px solid #007bff;
+        }
+
+        h2 {
+            color: #58a6ff;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #0d1117;
+            border: 1px solid #30363d;
+            border-radius: 8px;
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 15px;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #000;
+            font-size: 0.9rem;
+            color: #8b949e;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#historia">Historia</a>
+            <a href="#reglas">Reglas</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <div class="hero" id="inicio">
+        <h1>BÉISBOL</h1>
+        <p>Pasión, Estrategia y Poder</p>
+    </div>
+
+    <div class="container">
+        
+        <section class="section" id="historia">
+            <h2>El Rey de los Deportes</h2>
+            <p>El béisbol es más que un juego; es una tradición que une generaciones. Desde los campos de tierra hasta los estadios de las Grandes Ligas, la emoción de un <i>home run</i> es incomparable.</p>
+        </section>
+
+        <div class="grid">
+            <div class="card">
+               <!-- <img src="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" alt="Guante de béisbol"> -->
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ6uNfF-JrgoPciBp9VFkhlHhobjo3hBcX9A&s" alt="">
+               <div class="card-content">
+                    <h3>Defensa Impecable</h3>
+                    <p>El arte del fildeo requiere reflejos felinos y una coordinación perfecta bajo presión.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1562077772-3bd90403f7f0?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Bateador">
+                <div class="card-content">
+                    <h3>El Bateo</h3>
+                    <p>Golpear una pelota que viaja a 100 mph es considerado uno de los retos más difíciles de cualquier deporte.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1515516089376-88db1e26e9c0?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Estadio">
+                <div class="card-content">
+                    <h3>Grandes Estadios</h3>
+                    <p>La atmósfera de un estadio lleno bajo las luces nocturnas es una experiencia mística para el fanático.</p>
+                </div>
+            </div>
+        </div>
+
+        <section class="section" id="reglas" style="margin-top: 30px;">
+            <h2>Conceptos Básicos</h2>
+            <ul>
+                <li><strong>Innings:</strong> El juego se divide normalmente en 9 entradas.</li>
+                <li><strong>Outs:</strong> El equipo a la ofensiva tiene 3 oportunidades por entrada.</li>
+                <li><strong>Diamante:</strong> El campo está compuesto por cuatro bases: Primera, Segunda, Tercera y Home.</li>
+            </ul>
+        </section>
+
+    </div>
+
+    <footer>
+        &copy; 2024 Fanáticos del Béisbol | Creado con pasión por el juego.
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AquaSport | Natación y Clavados</title>
+    <style>
+        /* Paleta de Colores: Azul Agua (#00b4d8), Azul Profundo (#03045e) y Blanco */
+        :root {
+            --azul-claro: #caf0f8;
+            --azul-medio: #1d7283;
+            --azul-marino: #696bd3;
+            --blanco: #020231;
+        }
+
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--blanco);
+            color: var(--azul-marino);
+        }
+
+        /* Navegación Transparente */
+        header {
+            background-color: var(--azul-marino);
+            padding: 20px 0;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: var(--azul-claro);
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--blanco);
+        }
+
+        /* Hero dinámico con olas */
+        .hero {
+            background: linear-gradient(rgba(3, 4, 94, 0.6), rgba(0, 180, 216, 0.4)), 
+                        url('https://images.unsplash.com/photo-1530549387633-f71f9911bc01?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 450px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        /* Secciones */
+        .container {
+            max-width: 1100px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+
+        .split-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 60px;
+            align-items: center;
+        }
+
+        .text-box {
+            padding: 20px;
+        }
+
+        .text-box h2 {
+            color: var(--azul-medio);
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+
+        .img-container img {
+            width: 100%;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,180,216,0.2);
+        }
+
+        /* Tarjetas de Clavados */
+        .diving-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            background-color: var(--azul-claro);
+            padding: 40px;
+            border-radius: 30px;
+        }
+
+        .diving-card {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+            border-bottom: 4px solid var(--azul-medio);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--azul-marino);
+            color: white;
+            text-align: center;
+            padding: 40px;
+            margin-top: 50px;
+        }
+
+        /* Responsivo */
+        @media (max-width: 768px) {
+            .split-section { grid-template-columns: 1fr; }
+            .hero h1 { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="#natacion">Natación</a>
+           
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>DOMINA EL AGUA</h1>
+        <p>Velocidad, Resistencia y Perfección</p>
+    </section>
+
+    <div class="container">
+        
+        <div class="split-section" id="natacion">
+            <div class="text-box">
+                <h2>Natación</h2>
+                <p>La natación es uno de los deportes más completos que existen. Combina fuerza, flexibilidad y control respiratorio en un entorno de bajo impacto.</p>
+                <p>Desde los 50m libres hasta las maratones de aguas abiertas, cada brazada cuenta.</p>
+            </div>
+            <div class="img-container">
+                <img src="https://images.unsplash.com/photo-1519315901367-f34ff9154487?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Nadador en competencia">
+            </div>
+        </div>
+
+        <center>
+            <div class="text-box">
+                <h2>Clavados</h2>
+                <video width="640" height="360" controls>
+                    <source src="videos/El clavadista mexicano Osmar Olvera logró medalla de bronce en trampolín de 3 metros en Doha 2024 (1).mp4"
+                <p>El arte de desafiar la gravedad. Los clavados exigen una concentración absoluta y una estética perfecta desde el trampolín o la plataforma.</p>
+                <p>La entrada limpia al agua, sin salpicar, es el sello de un maestro.</p>
+                </video>
+            </div>
+        </div>
+        </center>
+
+        <h2 style="text-align: center; color: var(--azul-marino);">Categorías de Salto</h2>
+        <div class="diving-grid">
+            <div class="diving-card">
+                <h3>Trampolín 3m</h3>
+                <p>Aprovechando la elasticidad para lograr altura y giros rápidos.</p>
+            </div>
+            <div class="diving-card">
+                <h3>Plataforma 10m</h3>
+                <p>Pura valentía y control vertical desde una altura imponente.</p>
+            </div>
+            <div class="diving-card">
+                <h3>Sincronizados</h3>
+                <p>Dos atletas, un solo movimiento. La armonía máxima en el aire.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 AQUASPORT | Siente la libertad bajo el agua.</p>
+    </footer>
+
+</body>
+</html>

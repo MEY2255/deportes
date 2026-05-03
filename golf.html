@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Golf Elite | Precisión y Naturaleza</title>
+    <style>
+        /* Paleta: Blanco (#FFFFFF), Verde Suave (#f0f7f4) y Verde Golf (#2d5a27) */
+        :root {
+            --verde-oscuro: #18a813;
+            --verde-golf: #accea7;
+            --verde-cesped: #7fb069;
+            --blanco-puro: #02300e;
+            --gris-claro: #134628;
+        }
+
+        body {
+            font-family: 'Garamond', serif; /* Una fuente más clásica y elegante */
+            margin: 0;
+            padding: 0;
+            background-color: var(--blanco-puro);
+            color: #fff6f6;
+        }
+
+        /* Navegación Estilo Club */
+        header {
+            background-color: var(--blanco-puro);
+            padding: 25px 0;
+            text-align: center;
+            border-bottom: 1px solid #ddd;
+        }
+
+        nav a {
+            color: var(--verde-oscuro);
+            text-decoration: none;
+            margin: 0 25px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+        }
+
+        nav a:hover {
+            color: var(--verde-cesped);
+        }
+
+        /* Hero Section - El Green */
+        .hero {
+            background: linear-gradient(rgba(255,255,255,0.1), rgba(255,255,255,0.1)), 
+                        url('https://images.unsplash.com/photo-1587174486073-ae5e5cff23aa?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 500px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            border-bottom: 10px solid var(--verde-golf);
+        }
+
+        .hero h1 {
+            font-size: 4.5rem;
+            margin: 0;
+            color: var(--blanco-puro);
+            text-shadow: 2px 2px 15px rgba(0,0,0,0.4);
+            font-weight: lighter;
+        }
+
+        /* Contenedor */
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        .intro {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .intro h2 {
+            color: var(--verde-golf);
+            font-size: 2.5rem;
+            border-bottom: 2px solid var(--verde-cesped);
+            display: inline-block;
+            padding-bottom: 10px;
+        }
+
+        /* Galería de Estilo de Vida */
+        .grid-golf {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+        }
+
+        .card {
+            background: var(--gris-claro);
+            padding: 10px;
+            border: 1px solid #eee;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+
+        .card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .card-title {
+            padding: 20px;
+            text-align: center;
+            background: white;
+        }
+
+        .card-title h3 {
+            margin: 0;
+            color: var(--verde-oscuro);
+            font-size: 1.4rem;
+        }
+
+        /* Sección de Etiquetas */
+        .etiqueta {
+            background-color: var(--verde-oscuro);
+            color: white;
+            padding: 50px;
+            margin-top: 60px;
+            border-radius: 5px;
+            text-align: center;
+        }
+
+        /* Footer */
+        footer {
+            padding: 40px;
+            text-align: center;
+            background: #f9f9f9;
+            color: #777;
+            border-top: 1px solid #eee;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="#">El Campo</a>
+            <a href="#">Equipo</a>
+            <a href="#">Torneos</a>
+            <a href="#">Membresía</a>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <h1>GOLF ELITE</h1>
+    </div>
+
+    <div class="container">
+        
+        <div class="intro">
+            <h2>El Arte del Swing</h2>
+            <p>Un deporte donde la paciencia se encuentra con la precisión. El golf es un desafío contra uno mismo en los paisajes más hermosos del mundo.</p>
+        </div>
+
+        <div class="grid-golf">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1535131749006-b7f58c99034b?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Pelota de golf">
+                <div class="card-title">
+                    <h3><a href="https://www.druids.com/es/blogs/golf/12-essential-items-every-golfer-needs-in-their-golf-bag">El Equipamiento</a></h3>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1593111774240-d529f12cf4bb?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Paisaje de golf">
+                <div class="card-title">
+                    <h3>El Paisaje</h3>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1623150502742-6a849aa94be4?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Jugador de golf">
+                <div class="card-title">
+                    <h3><a href="https://golfcostabrava.com/los-tipos-de-golpe-en-golf-y-como-entrenarlos/">La Técnica</a></h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="etiqueta">
+            <h2>Caballerosidad y Honor</h2>
+            <p>A diferencia de otros deportes, el golf se rige por un estricto código de etiqueta y honestidad, donde el jugador es su propio juez.</p>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 THE GOLF CLUB | Silencio, se está jugando.</p>
+    </footer>
+
+</body>
+</html>

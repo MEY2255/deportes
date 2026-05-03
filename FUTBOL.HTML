@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pasión Futbolera | El Deporte Rey</title>
+    <style>
+        /* Paleta de colores: Azul (#003366) y Verde (#28a745) */
+        :root {
+            --azul-oscuro: #001d3d;
+            --azul-brillante: #003566;
+            --verde-cesped: #2d6a4f;
+            --verde-claro: #40916c;
+            --blanco: #f8f9fa;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--azul-oscuro);
+            color: var(--blanco);
+        }
+
+        /* Navegación */
+        header {
+            background-color: var(--azul-brillante);
+            padding: 15px 0;
+            border-bottom: 5px solid var(--verde-cesped);
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--verde-claro);
+        }
+
+        /* Banner Principal */
+        .hero {
+            background: linear-gradient(rgba(0, 29, 61, 0.7), rgba(45, 106, 79, 0.7)), 
+                        url('https://images.unsplash.com/photo-1574629810360-7efbbe195018?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 450px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            margin: 0;
+            text-transform: uppercase;
+            text-shadow: 3px 3px 10px rgba(0,0,0,0.5);
+        }
+
+        /* Contenedor de Contenido */
+        .container {
+            max-width: 1200px;
+            margin: -50px auto 40px;
+            padding: 0 20px;
+        }
+
+        /* Tarjetas de Información */
+        .grid-futbol {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background-color: white;
+            color: #333;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card-content h3 {
+            color: var(--azul-brillante);
+            margin-top: 0;
+        }
+
+        /* Sección de Stats con color Verde */
+        .stats-section {
+            background-color: var(--verde-cesped);
+            border-radius: 15px;
+            padding: 40px;
+            margin-top: 40px;
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            text-align: center;
+        }
+
+        .stat-item h2 {
+            font-size: 2.5rem;
+            margin: 0;
+            color: white;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #000;
+            padding: 30px;
+            text-align: center;
+            font-size: 0.9rem;
+            border-top: 2px solid var(--verde-claro);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="#">HISTORIA</a>
+     
+        </nav>
+    </header>
+
+    <div class="hero">
+        <h1>FÚTBOL</h1>
+        <p>Gritos, Goles y Gloria</p>
+    </div>
+
+    <div class="container">
+        
+        <div class="grid-futbol">
+            <div class="card">
+                <img src="data:image/jpeg;base64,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" alt="Balón de fútbol">
+                <div class="card-content">
+                    <h3>La Magia del Balón</h3>
+                    <p>Desde el Jabulani hasta el Al Rihla, la tecnología del balón ha evolucionado para hacer el juego más rápido y espectacular.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Estadio de fútbol">
+                <div class="card-content">
+                    <h3>Templos del Fútbol</h3>
+                    <p>Los estadios no son solo cemento, son catedrales donde millones de personas comparten una misma pasión cada semana.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://img.asmedia.epimg.net/resizer/v2/EHH2U4VBG5MVNBEMLZPBEEWXMY.jpg?auth=edc20082d76b6abed7f01bf3b9494ffbb6279e31ec6af67efa1ffb0b66c7e302&width=1472&height=1104&smart=true" alt="Jugador celebrando">
+                <div class="card-content">
+                    <h3>Leyendas Eternas</h3>
+                    <p>Pelé, Maradona, Messi y Cristiano han elevado este deporte a un nivel artístico nunca antes visto.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="stats-section">
+            <div class="stat-item">
+                <h2>90'</h2>
+                <p>Minutos de Emoción</p>
+            </div>
+            <div class="stat-item">
+                <h2>11</h2>
+                <p>Guerreros en Cancha</p>
+            </div>
+            <div class="stat-item">
+                <h2>∞</h2>
+                <p>Pasión Sin Límites</p>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 MUNDO FÚTBOL | El lenguaje universal del planeta.</p>
+    </footer>
+
+</body>
+</html>
